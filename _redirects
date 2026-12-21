@@ -1,10 +1,11 @@
 # Legacy URLs kept alive (Netlify paths are case-sensitive)
-/gitsyncpro      /GitSyncPro.html    200
-/gitsync         /GitSyncPro.html    200
-/pptx            /pptx-to-pdf.html   200
+/gitsyncpro      /GitSyncPro.html    200!
+/gitsync         /GitSyncPro.html    200!
+/pptx            /pptx-to-pdf.html   200!
 /banner1.png               /assets/images/source/banner1.png               200
 /banner_gitsyncpro.jpg     /assets/images/source/banner_gitsyncpro.jpg     200
 /logo.png                  /assets/images/source/logo.png                  200
+/Logo.png                  /assets/images/source/logo.png                  200
 /prabhath.jpg              /assets/images/source/prabhath.jpg              200
 /screenshot.png            /assets/images/source/screenshot.png            200
 /studio-pixel.gif          /assets/images/source/studio-pixel.gif          200
