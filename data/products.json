@@ -1,0 +1,93 @@
+{
+  "products": [
+    {
+      "id": "pptx-to-pdf-merger",
+      "name": "PPTX to PDF Merger",
+      "version": "V 0.0.2",
+      "tagline": "Convert & Merge PowerPoint Files with Ease",
+      "description": "A professional utility that converts and merges multiple PowerPoint (.pptx) files into a single, organized PDF document. Powered by Microsoft PowerPoint COM automation for high-fidelity, layout-perfect PDF output.",
+      "banner": "assets/images/pptx-banner",
+      "bannerWidths": [
+        640,
+        762
+      ],
+      "screenshot": "assets/images/pptx-screenshot",
+      "screenshotWidths": [
+        600,
+        863
+      ],
+      "platform": "windows",
+      "platformLabel": "Windows 10 / 11",
+      "category": "Document Tools",
+      "status": "available",
+      "detailPage": "pptx-to-pdf.html",
+      "repo": "https://github.com/Prabhath528/pptx-to-pdf-merger",
+      "tags": [
+        "PDF",
+        "PowerPoint",
+        "PPTX",
+        "Converter",
+        "Merger"
+      ],
+      "stack": [
+        "Python",
+        "Qt5"
+      ],
+      "highlights": [
+        "Batch PPTX to PDF conversion",
+        "Merge multiple files into one PDF",
+        "Add Files… from any folder",
+        "Remove files from the queue",
+        "PowerPoint COM — layout-perfect output",
+        "Automatic update checker on startup"
+      ],
+      "primary": {
+        "label": "Install on Windows",
+        "note": "PowerShell installer",
+        "kind": "command",
+        "command": "irm \"https://raw.githubusercontent.com/Prabhath528/pptx-to-pdf-merger/refs/heads/main/online_install.ps1\" | iex"
+      }
+    },
+    {
+      "id": "gitsync-pro",
+      "name": "GitSync Pro",
+      "version": "V 1.0.0",
+      "tagline": "One-Click GitHub Push & Auto-Sync Utility",
+      "description": "A one-click GitHub push and auto-sync utility for Windows. GitSync Pro watches your project, auto-detects what changed, and pushes to GitHub from a global hotkey or a single Quick Sync popup — no terminal required.",
+      "banner": "assets/images/gitsync-banner",
+      "bannerWidths": [
+        640,
+        1200
+      ],
+      "platform": "windows",
+      "platformLabel": "Windows 10 / 11 · 64-bit",
+      "category": "Developer Tools",
+      "status": "available",
+      "detailPage": "GitSyncPro.html",
+      "tags": [
+        "Git",
+        "GitHub",
+        "Sync",
+        "Automation",
+        "Developer Tools"
+      ],
+      "stack": [
+        "Python",
+        "Qt5",
+        "SQLite"
+      ],
+      "highlights": [
+        "One-click push with the Quick Sync popup",
+        "Global hotkey — Ctrl + Shift + G",
+        "Create & Sync wizard for brand-new repos",
+        "Runs silently in the Windows system tray"
+      ],
+      "primary": {
+        "label": "Download GitSyncPro.exe",
+        "note": "Standalone installer",
+        "kind": "download",
+        "href": "https://github.com/Prabhath528/PixelForgeStudio/releases/download/V1.0.0/GitSyncPro.exe"
+      }
+    }
+  ]
+}

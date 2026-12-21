@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pixelforgestudioprabhath.netlify.app/sitemap.xml

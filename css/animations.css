@@ -1,0 +1,13 @@
+/* motion states — content is always visible unless the motion engine is confirmed running */
+.motion [data-reveal]{opacity:0;transform:translateY(26px)}
+.motion [data-reveal].is-in{opacity:1;transform:none;transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.motion .hero__title span{display:block;overflow:hidden}
+.motion .hero__title span>i{display:block;font-style:normal;transform:translateY(105%)}
+.motion .hero__lead,.motion .hero__cta,.motion .hero__kicker{opacity:0}
+.motion .svc__art svg .dr{stroke-dashoffset:var(--len,400)}
+.motion .svc.is-in .svc__art svg .dr{stroke-dashoffset:0;transition:stroke-dashoffset 1.6s var(--ease) .2s}
+.hero__title span>i{font-style:normal;display:inline}
+.page-enter{animation:pageIn .8s var(--ease) both}
+@keyframes pageIn{from{opacity:0;transform:translateY(14px)}}
+@media (prefers-reduced-motion:reduce){.motion [data-reveal]{opacity:1;transform:none}.motion .hero__title span>i{transform:none}.motion .hero__lead,.motion .hero__cta,.motion .hero__kicker{opacity:1}}
+.motion .hero__title span{padding-block:.05em;margin-block:-.05em}

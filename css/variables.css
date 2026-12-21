@@ -1,0 +1,39 @@
+/* Pixel Forge Studio 2.0 — design tokens */
+@font-face{font-family:"Syne";src:url("../assets/fonts/syne-latin-wght-normal.woff2") format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url("../assets/fonts/hanken-grotesk-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url("../assets/fonts/jetbrains-mono-latin-wght-normal.woff2") format("woff2");font-weight:100 800;font-style:normal;font-display:swap}
+
+:root{
+  /* palette: black → graphite → charcoal, one electric blue, one rare ember */
+  --void:#050608;
+  --graphite:#0b0d11;
+  --charcoal:#12151b;
+  --steel:#1d222b;
+  --line:rgba(244,245,247,.11);
+  --line-strong:rgba(244,245,247,.22);
+  --white:#f4f5f7;
+  --mute:#a3acba;
+  --dim:#6f7886;
+  --blue:#2f6bff;
+  --blue-hi:#6f97ff;
+  --blue-deep:#143a99;
+  --blue-glow:rgba(47,107,255,.32);
+  --ember:#ff8a3d;
+
+  --font-display:"Syne","Arial Narrow",system-ui,sans-serif;
+  --font-text:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+
+  --fs-body:clamp(1rem,.95rem + .25vw,1.14rem);
+  --fs-lead:clamp(1.15rem,1rem + .8vw,1.55rem);
+  --fs-h3:clamp(1.5rem,1.1rem + 1.6vw,2.4rem);
+  --fs-h2:clamp(2.3rem,1rem + 5.2vw,5.4rem);
+  --fs-hero:clamp(3.3rem,2rem + 11.2vw,11.5rem);
+
+  --pad:clamp(1.25rem,4.5vw,4.5rem);
+  --maxw:1380px;
+  --nav-h:72px;
+  --radius:4px;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --ease-in:cubic-bezier(.64,0,.78,0);
+}

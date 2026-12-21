@@ -1,0 +1,73 @@
+{
+  "services": [
+    {
+      "id": "software",
+      "name": "Software Development",
+      "summary": "Desktop and system applications built for performance and reliability.",
+      "desc": "Desktop and system applications built for performance and reliability. From utility tools to full enterprise-grade software solutions.",
+      "stack": [
+        "Python",
+        "PyQt5",
+        "SQLite"
+      ],
+      "proof": {
+        "label": "Shipped",
+        "items": [
+          {
+            "name": "GitSync Pro",
+            "href": "GitSyncPro.html"
+          },
+          {
+            "name": "PPTX to PDF Merger",
+            "href": "pptx-to-pdf.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "web",
+      "name": "Web Development",
+      "summary": "Responsive, fast-loading, SEO-optimized websites.",
+      "desc": "Responsive, fast-loading, SEO-optimized websites with clean code, modern design, and cross-browser compatibility guaranteed.",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "proof": {
+        "label": "Live work",
+        "items": [
+          {
+            "name": "Grains & Grounds",
+            "href": "https://grainsandgrounds.netlify.app/"
+          },
+          {
+            "name": "Amber perfume web",
+            "href": "https://amberappnew.netlify.app/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "webapp",
+      "name": "Web Applications",
+      "summary": "Cloud-based, logic-heavy apps with a real backend.",
+      "desc": "Cloud-based and logic-heavy web apps built with Vue.js, FastAPI, and PostgreSQL — scalable architecture for real business requirements.",
+      "stack": [
+        "Vue.js",
+        "FastAPI",
+        "PostgreSQL",
+        "Firebase"
+      ],
+      "proof": {
+        "label": "Live work",
+        "items": [
+          {
+            "name": "Learn-Forge SaaS Platform",
+            "href": "https://lern-forge-frontend1-kijf.vercel.app/"
+          }
+        ]
+      }
+    }
+  ]
+}
