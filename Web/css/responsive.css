@@ -1,0 +1,16 @@
+@media (max-width:980px){
+  .svc,.svc:nth-of-type(even){grid-template-columns:1fr;min-height:0}
+  .svc:nth-of-type(even) .svc__art{order:0}
+  .svc__art{max-width:520px}
+  .section{padding-block:clamp(4rem,14vw,6rem)}
+}
+@media (max-width:640px){
+  :root{--nav-h:64px}
+  .brand span.word{display:none}
+  .brand img{width:42px}
+  .creation{height:140svh}
+  .hero{height:170svh}
+  .step::before{top:1.9rem}
+}
+@media (hover:none){.rail{display:none}}
+@media print{#stage,.atmos,.nav,.drawer,.rail{display:none!important}body{background:#fff;color:#000}}

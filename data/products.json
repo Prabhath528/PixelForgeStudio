@@ -88,6 +88,49 @@
         "kind": "download",
         "href": "https://github.com/Prabhath528/PixelForgeStudio/releases/download/V1.0.0/GitSyncPro.exe"
       }
+    },
+    {
+      "id": "screen-studio",
+      "name": "Screen Studio",
+      "version": "V 1.0.0",
+      "tagline": "Smart screen recorder for social formats",
+      "description": "A smart Windows screen recorder that records straight into social media formats. It follows your mouse, shows click effects, blurs private information, records microphone and device audio, and takes screenshots on beautiful backgrounds.",
+      "banner": "assets/images/screenstudio-banner",
+      "bannerWidths": [
+        640,
+        1200
+      ],
+      "platform": "windows",
+      "platformLabel": "Windows 10 / 11",
+      "category": "Creator Tools",
+      "status": "available",
+      "detailPage": "ScreenStudio.html",
+      "repo": "https://github.com/Prabhath528/ScreenStudio",
+      "tags": [
+        "Screen Recorder",
+        "Screenshot",
+        "TikTok",
+        "Reels",
+        "YouTube"
+      ],
+      "stack": [
+        "Python",
+        "PyQt5",
+        "OpenCV",
+        "FFmpeg"
+      ],
+      "highlights": [
+        "Templates for 9:16, 4:5, 1:1, 2:3 and 16:9",
+        "Auto mouse follow and zoom",
+        "10 click effects and spotlight",
+        "Blur private information"
+      ],
+      "primary": {
+        "label": "Download ScreenStudio.exe",
+        "note": "Windows installer",
+        "kind": "download",
+        "href": "https://github.com/Prabhath528/ScreenStudio/releases/download/v1.0.0/ScreenStudio.exe"
+      }
     }
   ]
 }

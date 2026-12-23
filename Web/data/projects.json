@@ -1,0 +1,119 @@
+[
+  {
+    "id": 1,
+    "name": "Learn-Forge SaaS Platform",
+    "category": "webapp",
+    "desc": "A production-ready e-learning SaaS platform built with Vue.js and FastAPI. Delivers course management, student progress tracking, interactive quizzes, subscription billing, and a powerful admin dashboard — all backed by a scalable PostgreSQL database with full REST API architecture.",
+    "img": "https://i.pinimg.com/1200x/ed/03/da/ed03dafd0a8b98321798de541218b1c4.jpg",
+    "local": "assets/images/learnforge",
+    "localExt": [
+      640,
+      1280
+    ],
+    "link": "https://lern-forge-frontend1-kijf.vercel.app/",
+    "video": "",
+    "tech": [
+      "Vue.js",
+      "Tailwind CSS",
+      "PostgreSQL",
+      "FastAPI"
+    ],
+    "year": "2026",
+    "status": "Live"
+  },
+  {
+    "id": 2,
+    "name": "Grains & Grounds",
+    "category": "web",
+    "desc": "A designer-focused web interface for a specialty coffee brand. Built with semantic HTML5 and vanilla CSS, it features a clean responsive layout, dynamic tabbed menus, and smooth scroll animations for a premium digital storefront and seamless user navigation.",
+    "img": "https://i.pinimg.com/736x/e4/1e/40/e41e4088c877596ace9f76d2a7670101.jpg",
+    "link": "https://grainsandgrounds.netlify.app/",
+    "video": "",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "year": "2026",
+    "status": "Live"
+  },
+  {
+    "id": 3,
+    "name": "Amber perfume web",
+    "category": "web",
+    "desc": "A minimalist, high-performance luxury e-commerce web application with dynamic fragrance family filtering, visual scent breakdown guides, interactive shopping cart capabilities, and smooth UI animations — built using vanilla HTML5, CSS3, and JavaScript.",
+    "img": "https://i.pinimg.com/736x/58/b7/87/58b7879e05ede1edd7dc99568f031a74.jpg",
+    "link": "https://amberappnew.netlify.app/",
+    "video": "",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "year": "2026",
+    "status": "Live"
+  },
+  {
+    "id": 4,
+    "name": "PPTX to PDF Merger",
+    "category": "software",
+    "desc": "A professional utility that converts and merges multiple PowerPoint (.pptx) files into a single, organized PDF document. Powered by Microsoft PowerPoint COM automation for high-fidelity, layout-perfect PDF output.",
+    "img": "https://pixelforgestudioprabhath.netlify.app/banner1.png",
+    "local": "assets/images/pptx-banner",
+    "localExt": [
+      640,
+      762
+    ],
+    "link": "pptx-to-pdf.html",
+    "video": "",
+    "tech": [
+      "Python",
+      "Qt5"
+    ],
+    "year": "2026",
+    "status": "Now Available"
+  },
+  {
+    "id": 5,
+    "name": "GitSyncPro",
+    "category": "software",
+    "desc": "A one-click GitHub push and auto-sync utility for Windows. GitSync Pro watches your project, auto-detects what changed, and pushes to GitHub from a global hotkey or a single Quick Sync popup — no terminal required.",
+    "img": "https://pixelforgestudioprabhath.netlify.app/banner_gitsyncpro.jpg",
+    "local": "assets/images/gitsync-banner",
+    "localExt": [
+      640,
+      1200
+    ],
+    "link": "GitSyncPro.html",
+    "video": "",
+    "tech": [
+      "Python",
+      "Qt5",
+      "SQLite"
+    ],
+    "year": "2026",
+    "status": "Now Available"
+  },
+  {
+    "id": 6,
+    "name": "Screen Studio",
+    "category": "software",
+    "desc": "A smart Windows screen recorder that records straight into social media formats. It follows your mouse, shows click effects, blurs private information, records microphone and device audio, and takes screenshots on beautiful backgrounds.",
+    "img": "assets/images/screenstudio-banner-1200.webp",
+    "local": "assets/images/screenstudio-banner",
+    "localExt": [
+      640,
+      1200
+    ],
+    "link": "ScreenStudio.html",
+    "video": "",
+    "tech": [
+      "Python",
+      "PyQt5",
+      "OpenCV",
+      "FFmpeg"
+    ],
+    "year": "2026",
+    "status": "Now Available"
+  }
+]

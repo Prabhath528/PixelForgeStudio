@@ -93,5 +93,27 @@
     ],
     "year": "2026",
     "status": "Now Available"
+  },
+  {
+    "id": 6,
+    "name": "Screen Studio",
+    "category": "software",
+    "desc": "A smart Windows screen recorder that records straight into social media formats. It follows your mouse, shows click effects, blurs private information, records microphone and device audio, and takes screenshots on beautiful backgrounds.",
+    "img": "assets/images/screenstudio-banner-1200.webp",
+    "local": "assets/images/screenstudio-banner",
+    "localExt": [
+      640,
+      1200
+    ],
+    "link": "ScreenStudio.html",
+    "video": "",
+    "tech": [
+      "Python",
+      "PyQt5",
+      "OpenCV",
+      "FFmpeg"
+    ],
+    "year": "2026",
+    "status": "Now Available"
   }
 ]

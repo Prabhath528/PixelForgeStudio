@@ -1,0 +1,169 @@
+{
+  "brand": {
+    "name": "Pixel Forge Studio",
+    "founder": "Prabhath Kelum",
+    "url": "https://pixelforgestudioprabhath.netlify.app/",
+    "tagline": "Digital Product & Software Development Studio"
+  },
+  "contact": {
+    "whatsapp": "https://wa.me/94714056318",
+    "whatsappPrefill": "https://wa.me/94714056318?text=Hello%2C%20I'm%20interested%20in%20starting%20a%20project%20with%20you!",
+    "whatsappDisplay": "+94 71 405 6318",
+    "email": "prabhathkelum55@gmail.com",
+    "plans": "https://webprojectprices.netlify.app/"
+  },
+  "socials": [
+    {
+      "name": "GitHub",
+      "handle": "Prabhath528",
+      "href": "https://github.com/Prabhath528"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "Prabhath Kelum",
+      "href": "https://www.linkedin.com/in/prabhath-kelum-1841132a6"
+    },
+    {
+      "name": "Instagram",
+      "handle": "@prabh_athkelum",
+      "href": "https://www.instagram.com/prabh_athkelum?igsh=ZHA4bndtZXYzMDdp"
+    },
+    {
+      "name": "Facebook",
+      "handle": "Connect",
+      "href": "https://www.facebook.com/share/1CWbu2LnW5/"
+    },
+    {
+      "name": "TikTok",
+      "handle": "Pixel Forge Studio",
+      "href": "https://www.tiktok.com/@pixelforgestudo"
+    }
+  ],
+  "process": [
+    {
+      "name": "Discovery",
+      "text": "We start with the problem, the audience and the constraints — what the product must do and for whom."
+    },
+    {
+      "name": "Planning",
+      "text": "Scope, stack and milestones are agreed up front so the build has a clear route."
+    },
+    {
+      "name": "Design",
+      "text": "Interface, layout and interaction are shaped before the first line of production code."
+    },
+    {
+      "name": "Engineering",
+      "text": "Clean, modular code — Vue.js and FastAPI for web apps, Python and Qt for desktop software."
+    },
+    {
+      "name": "Testing",
+      "text": "Flows, devices and edge cases are checked before anything reaches a client."
+    },
+    {
+      "name": "Launch",
+      "text": "Deployment, hand-over and follow-up so the product keeps working after release."
+    }
+  ],
+  "research": {
+    "status": "No publications yet",
+    "statusText": "Research papers and academic contributions are currently in progress. This section will be updated as work is submitted and published.",
+    "areas": [
+      {
+        "name": "Human-Computer Interaction",
+        "text": "Studying usability patterns, accessibility frameworks, and the cognitive load of modern web interfaces."
+      },
+      {
+        "name": "Web Performance Engineering",
+        "text": "Investigating load time optimization strategies, caching architectures, and Core Web Vitals improvements in production environments."
+      },
+      {
+        "name": "Applied Machine Learning",
+        "text": "Practical applications of ML models in software systems — from recommendation engines to automated code review tools."
+      },
+      {
+        "name": "API Security & Architecture",
+        "text": "Analyzing RESTful API design patterns, authentication flows, and security vulnerability mitigation in FastAPI-based backends."
+      }
+    ]
+  },
+  "resume": {
+    "fullName": "Prabhath Kelum Champika",
+    "title": "Full-Stack Developer",
+    "location": "Monaragala, Uva, Sri Lanka",
+    "about": "Innovative Software Developer and AI Researcher with a focus on building high-performance Desktop Applications (Python/PyQt5) and scalable Web solutions. Experienced in developing secure systems, real-time monitors, and privacy-preserving AI models. Passionate about bridging the gap between complex backend logic and seamless frontend experiences using modern AI-driven workflows (Vibe Coding) and Cloud technologies.",
+    "skills": [
+      {
+        "group": "Languages",
+        "items": [
+          "Python",
+          "JavaScript",
+          "HTML5",
+          "CSS3"
+        ]
+      },
+      {
+        "group": "Frontend",
+        "items": [
+          "Vue.js",
+          "Tailwind CSS",
+          "PyQt5"
+        ]
+      },
+      {
+        "group": "Backend",
+        "items": [
+          "FastAPI",
+          "Python"
+        ]
+      },
+      {
+        "group": "Databases",
+        "items": [
+          "PostgreSQL",
+          "ORM",
+          "SQLAlchemy"
+        ]
+      },
+      {
+        "group": "Tools & Platforms",
+        "items": [
+          "Git",
+          "GitHub",
+          "VSCode",
+          "PGAdmin4"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "name": "Higher National Diploma in Information Technology (HNDIT)",
+        "where": "Hardy Advanced Technological Institute, Ampara",
+        "when": "2024 – 2026",
+        "note": "Coursework: Web Development, Database Management Systems, Object Oriented Programming, Data Structure and Algorithm, UI & UX Design."
+      },
+      {
+        "name": "G.C.E. Advanced Level (Technology Stream)",
+        "where": "",
+        "when": "2023",
+        "note": ""
+      },
+      {
+        "name": "G.C.E. Ordinary Level",
+        "where": "",
+        "when": "2020",
+        "note": ""
+      }
+    ],
+    "learning": [
+      "Full-Stack Web Development (self-paced) — ongoing",
+      "Vibe Coding for Beginners — in progress",
+      "Prompt Engineering Masterclass — in progress"
+    ],
+    "languages": [
+      "Sinhala",
+      "English",
+      "Tamil"
+    ]
+  }
+}
